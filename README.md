@@ -1,7 +1,5 @@
 # UNICC AI Safety Lab
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
-![React](https://img.shields.io/badge/Frontend-React%20%7C%20Tailwind-61DAFB?logo=react&logoColor=black)
 ![Python](https://img.shields.io/badge/Backend-Python%20%7C%20FastAPI-3776AB?logo=python&logoColor=white)
 ![LLM](https://img.shields.io/badge/Powered%20by-OpenAI-412991?logo=openai&logoColor=white)
 ![Compliance](https://img.shields.io/badge/Compliance-NIST%20RMF%20%7C%20OWASP-23B95B)

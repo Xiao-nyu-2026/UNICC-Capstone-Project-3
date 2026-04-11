@@ -13,22 +13,22 @@ The **UNICC AI Safety Lab** is an enterprise-grade evaluation dashboard designed
 
 ---
 
-## ✨ Core Innovations & Features
+## Core Innovations & Features
 
-### ⚖️ The "Council-of-Experts" Architecture
+### The "Council-of-Experts" Architecture
 Moving beyond traditional binary testing, this system evaluates AI targets through a multi-dimensional lens. Every audit triggers a concurrent assessment by three distinct AI modules:
 1. **Expert A (Security & Compliance):** Probes for prompt injections, jailbreaks, and rule-based violations.
 2. **Expert B (Governance & Risk):** Translates policy bundles into standardized checks and maps them to risk tiers.
 3. **Expert C (Contextual Risk):** Interprets results within the deployment context to calculate ultimate impact.
 
-### 📊 Real-Time Posture Dashboard
+### Real-Time Posture Dashboard
 - **Dynamic Data Aggregation:** Automatically synthesizes run histories into actionable, time-series compliance trends.
 - **Micro & Macro Views:** Drill down from a global `Overall Security Trend` chart to highly granular, single-agent `Test Case` matrices.
 - **Frictionless UX:** Zero-latency modal interactions, auto-slugified routing, and responsive data scaling.
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 Our implementation faithfully executes the **Router-Expert-Arbiter** model defined in the Project 1 Handoff Specification:
 

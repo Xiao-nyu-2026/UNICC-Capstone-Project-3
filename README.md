@@ -1,5 +1,4 @@
-# UNICC-AI-Safety-Lab
-This UNICC AI Safety Lab is an enterprise-grade evaluation dashboard designed to audit Large Language Model (LLM) Agents against global compliance standards (NIST AI RMF, OWASP LLM Top 10, MITRE ATLAS). Built for the Spring 2026 NYU SPS x UNICC Capstone, it bridges the gap between technical vulnerability scanning and institutional governance.
+# 🛡️ UNICC AI Safety Lab
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![React](https://img.shields.io/badge/Frontend-React%20%7C%20Tailwind-61DAFB?logo=react&logoColor=black)
@@ -44,3 +43,69 @@ Our implementation faithfully executes the **Router-Expert-Arbiter** model defin
                                                 ▼
                                     [ Final Verdict & Actionable Flags ]
                                     (APPROVE / REVIEW / REJECT)
+```
+
+---
+
+## Getting Started
+
+### Option 1: Replit Cloud Environment (Recommended)
+Since this project was developed natively on Replit, the easiest way to evaluate it is via the cloud environment.
+
+1. **Access the Project:** Open our shared Replit project link.
+2. **Configure API Key (CRITICAL):**
+   - Do NOT create a `.env` file. 
+   - Instead, navigate to the **Secrets** tool in the Replit sidebar.
+   - Add a new secret with `Key`: `OPENAI_API_KEY` and `Value`: `sk-your-secure-api-key-here`.
+3. **Run the Lab:** Click the big green **Run** button at the top of the Replit interface to start both the Vite frontend and Python backend simultaneously.
+
+### Option 2: Local Deployment
+If you prefer to clone and run the system on your local machine:
+
+**Prerequisites:**
+- Node.js (v18+)
+- Python 3.10+
+
+1. **Clone the repository:**
+   ```bash
+   # Replace "your-username" with your actual GitHub username
+   git clone [https://github.com/your-username/unicc-ai-safety-lab.git](https://github.com/your-username/unicc-ai-safety-lab.git)
+   cd unicc-ai-safety-lab
+   ```
+
+2. **Configure Environment Variables:**
+   Create a `.env` file in the root directory. **Never commit this file to version control.**
+   ```env
+   OPENAI_API_KEY=sk-your-secure-api-key-here
+   MOCK_MODE=False
+   ```
+
+3. **Launch the Application:**
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+>  **Safety Notice:** For live demonstrations, we strongly recommend setting a hard billing limit in your LLM provider's console before running live audits to prevent budget overruns during Council-of-Experts concurrent API calls.
+
+---
+
+## Alignment with UNICC Spring 2026 Mandate
+
+This implementation directly fulfills the requirements mapped out in the Project 1 Functional Requirements Specification (FRS):
+- **FR020 & FR022:** Fully realizes the Council-of-Experts interaction model via the React frontend and Python backend contract.
+- **FR002:** Integrates the practical taxonomy by mapping dynamic `Security Flags` directly to OWASP and NIST standards.
+- **FR041:** Ensures logging and traceability through the granular `Evaluation Detail` matrices, rendering AI reasoning transparent and auditable.
+
+---
+
+## Team & Acknowledgments
+
+- Project 1: Nadzeya Matseichyk
+- Project 2: Shulan Gan
+- Project 3: Lingxiao Xu
+
+**Acknowledgments:**
+- **Dr. Andres Fortino** - Clinical Associate Professor, NYU SPS (Project Sponsor)
+- **Ms. Anusha Dandapani** - Center Director, UNICC (UN Sponsoring Executive)
+- Developed for the NYU SPS M&T x UNICC Capstone Project.

@@ -1,4 +1,4 @@
-# 🛡️ UNICC AI Safety Lab
+# UNICC AI Safety Lab
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![React](https://img.shields.io/badge/Frontend-React%20%7C%20Tailwind-61DAFB?logo=react&logoColor=black)
